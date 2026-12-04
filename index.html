@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>personal | Portfolio</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation Bar -->
+  <header>
+    <a href="#home" class="logo">Rajan <span>Sahani</span></a>
+    
+    <!-- Mobile Hamburger Button -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+      <i data-lucide="menu" id="menuIcon"></i>
+    </button>
+
+    <!-- Navigation Links -->
+    <nav id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="home-content">
+      <h1>Personal Portfolio </h1>
+      <h2>I`m <span id="typewriter"></span></h2>
+      <p>
+       Hi, I’m Rajan, a developer passionate about building practical, real-world web applications and turning ideas into working products.
+      </p>
+      <div class="btn-group">
+        <a href="#contact" class="btn-cv">Download CV</a>
+        <div class="social-icons">
+          <a href="#" class="social-btn"><i data-lucide="linkedin"></i></a>
+          <a href="#" class="social-btn"><i data-lucide="youtube"></i></a>
+          <a href="#" class="social-btn"><i data-lucide="github"></i></a>
+          <a href="#" class="social-btn"><i data-lucide="instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="home-img-box">
+     <img src="/Professional Portrait Cutout.png" alt="Coding Tiger">
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2 class="section-title">My <span>Services</span></h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-card-header">
+          <i data-lucide="code-2"></i>
+          <span class="arrow-icon"><i data-lucide="arrow-up-right"></i></span>
+        </div>
+        <h3>Website Development</h3>
+        <p>I build responsive and modern websites using the latest technologies like React, Next.js, and Tailwind CSS.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card-header">
+          <i data-lucide="smartphone"></i>
+          <span class="arrow-icon"><i data-lucide="arrow-up-right"></i></span>
+        </div>
+        <h3>UX/UI Design</h3>
+        <p>Custom mobile and web interfaces designed to be pixel-perfect, clean, and intuitive for end users.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card-header">
+          <i data-lucide="trending-up"></i>
+          <span class="arrow-icon"><i data-lucide="arrow-up-right"></i></span>
+        </div>
+        <h3>SEO Optimization</h3>
+        <p>I improve website visibility on major search engines with optimized structures and high-speed delivery.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card-header">
+          <i data-lucide="palette"></i>
+          <span class="arrow-icon"><i data-lucide="arrow-up-right"></i></span>
+        </div>
+        <h3>Graphic Design</h3>
+        <p>Offering creative visuals, brand identity, and asset creation for modern digital applications.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card-header">
+          <i data-lucide="video"></i>
+          <span class="arrow-icon"><i data-lucide="arrow-up-right"></i></span>
+        </div>
+        <h3>Mentorship & Training</h3>
+        <p>Personal mentorship for beginners to advanced learners to break into tech and land web developer roles.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card-header">
+          <i data-lucide="camera"></i>
+          <span class="arrow-icon"><i data-lucide="arrow-up-right"></i></span>
+        </div>
+        <h3>Photography</h3>
+        <p>End-to-end delivery of media assets for projects, personal brands, and high-impact digital portfolios.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="about-container">
+      <div class="about-left">
+        <h2>Why <span>Hire Me ?</span></h2>
+        <p>I'm a passionate full-stack developer dedicated to building impactful digital experiences, blending clean code with scalable systems.</p>
+        <div class="tab-buttons">
+          <button class="tab-btn active" onclick="openTab(event, 'experience')">Experience</button>
+          <button class="tab-btn" onclick="openTab(event, 'education')">Education</button>
+          <button class="tab-btn" onclick="openTab(event, 'skills')">Skills</button>
+          <button class="tab-btn" onclick="openTab(event, 'about-me')">About Me</button>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <!-- Experience Tab -->
+        <div id="experience" class="tab-content active">
+          <div class="tab-item">
+            <span class="year">2023 - 2024</span>
+            <h3>Frontend Developer</h3>
+            <p class="place">● Mindstay Technology</p>
+            <p>Built responsive and optimized UIs using React.js and Tailwind CSS. Collaborated with backend teams to integrate APIs smoothly.</p>
+          </div>
+          <div class="tab-item">
+            <span class="year">2025 - 2026</span>
+            <h3>MERN Stack Intern</h3>
+            <p class="place">● TechGuide</p>
+            <p>Worked on full-stack web applications using the MERN stack. Gained hands-on experience in authentication, REST APIs, and MongoDB.</p>
+          </div>
+        </div>
+
+        <!-- Education Tab -->
+        <div id="education" class="tab-content">
+          <div class="tab-item">
+            <span class="year">2023 - 2027</span>
+            <h3>Bachelor of techonology CSE (B-tech)</h3>
+            <p class="place">● ITM Gida, Gorakhpur</p>
+            <p>Studied core subjects like Data Structures, Web Development, and Operating Systems. Built multiple academic projects using JavaScript and Node.</p>
+          </div>
+        </div>
+
+        <!-- Skills Tab -->
+        <div id="skills" class="tab-content">
+          <div class="skills-grid">
+            <div class="skill-card">HTML5</div>
+            <div class="skill-card">CSS3</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">React.js</div>
+            <div class="skill-card">Node.js</div>
+            <div class="skill-card">MongoDB</div>
+          </div>
+        </div>
+
+        <!-- About Me Tab -->
+        <div id="about-me" class="tab-content">
+          <div class="about-info-grid">
+            <div class="info-box"><span>Name:</span><strong>Rajan Sahani</strong></div>
+            <div class="info-box"><span>Country:</span><strong>India</strong></div>
+            <div class="info-box"><span>Industry:</span><strong>Software & IT</strong></div>
+            <div class="info-box"><span>Experience:</span><strong>hands on project  experience</strong></div>
+            <div class="info-box full-width"><span>Address:</span><strong>Nautwana, Maharajganj</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <div class="project-slider" id="projectContainer">
+      <!-- Dynamic Project Data -->
+    </div>
+    <div class="slider-btns">
+      <button class="slider-btn" onclick="prevProject()" aria-label="Previous Project"><i data-lucide="chevron-left"></i></button>
+      <button class="slider-btn" onclick="nextProject()" aria-label="Next Project"><i data-lucide="chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="contact-container">
+      <div class="contact-info">
+        <h2>Let's <span>Work Together.</span></h2>
+        <p>Have a project in mind or just want to say hello? Feel free to reach out anytime. I'm always open to discussing new ideas, collaborations, or opportunities!</p>
+        
+        <div class="contact-details">
+          <div class="detail-item">
+            <div class="detail-icon"><i data-lucide="phone"></i></div>
+            <div>
+              <small>Phone</small>
+              <p>+91 8176048632</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon"><i data-lucide="mail"></i></div>
+            <div>
+              <small>E-Mail</small>
+              <p>rajansahani35902@gmail.com</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon"><i data-lucide="map-pin"></i></div>
+            <div>
+              <small>Country</small>
+              <p>India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" onsubmit="handleFormSubmit(event)">
+        <h3>Contact <span>Me !</span></h3>
+        <div class="form-group-row">
+          <div class="form-group">
+            <label>Name:</label>
+            <input type="text" placeholder="your name" required>
+          </div>
+          <div class="form-group">
+            <label>Email:</label>
+            <input type="email" placeholder="alan@gmail.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Phone:</label>
+          <input type="tel" placeholder="+91 89xxxxxxx">
+        </div>
+        <div class="form-group">
+          <label>Message:</label>
+          <textarea placeholder="Hi Rajan sahani !" required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
